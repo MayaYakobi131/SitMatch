@@ -34,7 +34,7 @@ Babysitters can receive job requests, approve or decline them, and manage their 
 ---
 
 ### Role Selection Screen
-![Role Selection](screenshots/role_selection.png)  
+<img src="screenshots/role_selection.png" width="250"/>  
 This is the entry screen where users choose whether to continue as a parent or a babysitter.
 
 ---
@@ -42,60 +42,60 @@ This is the entry screen where users choose whether to continue as a parent or a
 ### Parent Screens
 
 #### Login
-![Parent Login](screenshots/parent_login.png)  
+<img src="screenshots/login_parent.png" width="250"/>  
 Allows parents to log into their account using email and password.
 
 #### Register
-![Parent Register](screenshots/parent_register.png)  
+<img src="screenshots/register_parent.png" width="250"/>  
 Allows new parents to create an account by entering their personal details.
 
 #### Home / Options
-![Parent Home](screenshots/parent_home.png)  
+<img src="screenshots/parent_options.png" width="250"/>  
 Main menu where parents can navigate to search babysitters, view the map, check requests, or edit their profile.
 
 #### Find a Babysitter
-![Find Babysitter](screenshots/find_babysitter.png)  
+<img src="screenshots/find_babysitter.png" width="250"/>  
 Displays a list of available babysitters with filtering options by city and price.
 
 #### Babysitter Profile
-![Babysitter Profile](screenshots/babysitter_profile_view.png)  
+<img src="screenshots/babysitter_profile_view.png" width="250"/>  
 Shows detailed information about a babysitter and allows sending a request.
 
 #### Map
-![Map](screenshots/map_parent.png)  
+<img src="screenshots/map_parent.png" width="250"/>  
 Displays babysitters on a map based on their location.
 
 #### My Requests
-![Parent Requests](screenshots/parent_requests.png)  
-Shows all requests sent by the parent, including their status (pending, accepted, declined).
+<img src="screenshots/parent_requests.png" width="250"/>  
+Shows all requests sent by the parent, including their status.
 
 #### Edit Profile
-![Parent Edit](screenshots/parent_edit_profile.png)  
-Allows parents to update information about their children, including number and ages.
+<img src="screenshots/parent_edit_profile.png" width="250"/>  
+Allows parents to update information about their children.
 
 ---
 
 ### Babysitter Screens
 
 #### Login
-![Babysitter Login](screenshots/babysitter_login.png)  
+<img src="screenshots/babysitter_login.png" width="250"/>  
 Allows babysitters to log into their account.
 
 #### Register
-![Babysitter Register](screenshots/babysitter_register.png)  
+<img src="screenshots/babysitter_register.png" width="250"/>  
 Allows new babysitters to create an account.
 
 #### Options
-![Babysitter Options](screenshots/babysitter_options.png)  
-Main screen where babysitters can choose to view job requests or manage their profile.
+<img src="screenshots/babysitter_options.png" width="250"/>  
+Main screen where babysitters can choose actions.
 
 #### Requests
-![Babysitter Requests](screenshots/babysitter_requests.png)  
-Displays incoming job requests and allows babysitters to approve or decline them.
+<img src="screenshots/babysitter_requests.png" width="250"/>  
+Displays incoming job requests.
 
 #### Edit Profile
-![Babysitter Edit](screenshots/babysitter_edit_profile.png)  
-Allows babysitters to update their city, hourly rate, and personal description.
+<img src="screenshots/babysitter_edit_profile.png" width="250"/>  
+Allows babysitters to update their profile.
 
 ---
 
@@ -135,8 +135,8 @@ Allows babysitters to update their city, hourly rate, and personal description.
 - Role-based system (Parent and Babysitter)
 - Real-time data using Firebase
 - Multiple interactive screens
-- Full request lifecycle (send → approve/decline → status)
-- Map integration for location-based search
+- Full request lifecycle
+- Map integration
 
 ---
 
